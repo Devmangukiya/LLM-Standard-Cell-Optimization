@@ -1,0 +1,13 @@
+{
+  "columns": [
+    { "column": 0, "pmos_net": "S_N", "pmos_dev": "MP1", "nmos_net": "S_N", "nmos_dev": "MN1" },
+    { "column": 1, "pmos_net": "A_N", "pmos_dev": "MP2", "nmos_net": "", "nmos_dev": "" },
+    { "column": 2, "pmos_net": "", "pmos_dev": "", "nmos_net": "A_N", "nmos_dev": "MN2" },
+    { "column": 3, "pmos_net": "B_N", "pmos_dev": "MP3", "nmos_net": "B_N", "nmos_dev": "MN3" },
+    { "column": 4, "pmos_net": "Y_N", "pmos_dev": "MP4", "nmos_net": "Y_N", "nmos_dev": "MN4" },
+    { "column": 5, "pmos_net": "Y_N", "pmos_dev": "MP5", "nmos_net": "Y_N", "nmos_dev": "MN5" },
+    { "column": 6, "pmos_net": "Y", "pmos_dev": "MP6", "nmos_net": "Y", "nmos_dev": "MN6" },
+    { "column": 7, "pmos_net": "", "pmos_dev": "", "nmos_net": "", "nmos_dev": "" },
+    { "column": 8, "pmos_net": "", "pmos_dev": "", "nmos_net": "", "nmos_dev": "" }
+  ]
+}

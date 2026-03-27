@@ -1,0 +1,21 @@
+* OA333X1 - 3-input OR-AND cell (Fig 6 style from PDCMOS paper)
+* Standard cell with 6 PMOS and 6 NMOS transistors
+.SUBCKT OA333X1 A B C D E F Y VDD VSS
+
+* PMOS stack — pull-up network
+MP1  Y    A    VDD  VDD  PMOS_VT W=200n L=18n
+MP2  NET1 B    VDD  VDD  PMOS_VT W=200n L=18n
+MP3  Y    C    NET1 VDD  PMOS_VT W=200n L=18n
+MP4  NET2 D    VDD  VDD  PMOS_VT W=200n L=18n
+MP5  Y    E    NET2 VDD  PMOS_VT W=200n L=18n
+MP6  Y    F    Y    VDD  PMOS_VT W=200n L=18n
+
+* NMOS stack — pull-down network
+MN1  NET3 A    VSS  VSS  NMOS_VT W=100n L=18n
+MN2  NET3 B    VSS  VSS  NMOS_VT W=100n L=18n
+MN3  NET3 C    VSS  VSS  NMOS_VT W=100n L=18n
+MN4  Y    D    NET3 VSS  NMOS_VT W=100n L=18n
+MN5  Y    E    NET3 VSS  NMOS_VT W=100n L=18n
+MN6  Y    F    NET3 VSS  NMOS_VT W=100n L=18n
+
+.ENDS OA333X1

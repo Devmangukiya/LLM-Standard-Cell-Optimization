@@ -1,0 +1,31 @@
+* MUX2X1 - 2-input Multiplexer
+* Y = S ? B : A
+.SUBCKT MUX2X1 A B S Y VDD VSS
+
+* 1. Inverter for S -> S_N
+MP1 S_N S VDD VDD PMOS_VT W=200n L=18n
+MN1 S_N S VSS VSS NMOS_VT W=100n L=18n
+
+* 2. Inverter for A -> A_N
+MP2 A_N A VDD VDD PMOS_VT W=200n L=18n
+MN2 A_N A VSS VSS NMOS_VT W=100n L=18n
+
+* 3. Inverter for B -> B_N
+MP3 B_N B VDD VDD PMOS_VT W=200n L=18n
+MN3 B_N B VSS VSS NMOS_VT W=100n L=18n
+
+* 4. Transmission Gate for path A (Passes A_N to Y_N when S=0)
+* When S=0, S_N=1 -> TG conducts
+MP4 Y_N S_N A_N VDD PMOS_VT W=200n L=18n
+MN4 Y_N S A_N VSS NMOS_VT W=100n L=18n
+
+* 5. Transmission Gate for path B (Passes B_N to Y_N when S=1)
+* When S=1, S_N=0 -> TG conducts
+MP5 Y_N S B_N VDD PMOS_VT W=200n L=18n
+MN5 Y_N S_N B_N VSS NMOS_VT W=100n L=18n
+
+* 6. Output Inverter Y_N -> Y
+MP6 Y Y_N VDD VDD PMOS_VT W=200n L=18n
+MN6 Y Y_N VSS VSS NMOS_VT W=100n L=18n
+
+.ENDS MUX2X1

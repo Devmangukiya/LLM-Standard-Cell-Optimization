@@ -1,0 +1,5 @@
+* Routability report for Seq13 — Fig 8 style from PDCMOS paper
+* Format: UNROUTED_NET X_START X_END DEVICES...
+NET027 3 11 MN4 MN7 MP3 MP6
+NET031 0 8  MN1 MN5 MP1 MP4
+NET019 5 12 MN6 MN9 MP5 MP8

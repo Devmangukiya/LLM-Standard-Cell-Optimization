@@ -1,0 +1,18 @@
+{
+  "cell_name": "OA333X1",
+  "cell_width": 12,
+  "columns": [
+    {"column": 0,  "pmos_dev": "MP1", "pmos_net": "Y",    "nmos_dev": "MN1", "nmos_net": "NET3"},
+    {"column": 1,  "pmos_dev": "MP2", "pmos_net": "NET1", "nmos_dev": "MN2", "nmos_net": "NET3"},
+    {"column": 2,  "pmos_dev": "MP3", "pmos_net": "Y",    "nmos_dev": "MN3", "nmos_net": "NET3"},
+    {"column": 3,  "pmos_dev": "MP4", "pmos_net": "NET2", "nmos_dev": "MN4", "nmos_net": "Y"},
+    {"column": 4,  "pmos_dev": "MP5", "pmos_net": "Y",    "nmos_dev": "MN5", "nmos_net": "Y"},
+    {"column": 5,  "pmos_dev": "MP6", "pmos_net": "Y",    "nmos_dev": "MN6", "nmos_net": "Y"},
+    {"column": 6,  "pmos_dev": "",    "pmos_net": "",     "nmos_dev": "",    "nmos_net": ""},
+    {"column": 7,  "pmos_dev": "",    "pmos_net": "",     "nmos_dev": "",    "nmos_net": ""},
+    {"column": 8,  "pmos_dev": "",    "pmos_net": "",     "nmos_dev": "",    "nmos_net": ""},
+    {"column": 9,  "pmos_dev": "",    "pmos_net": "",     "nmos_dev": "",    "nmos_net": ""},
+    {"column": 10, "pmos_dev": "",    "pmos_net": "",     "nmos_dev": "",    "nmos_net": ""},
+    {"column": 11, "pmos_dev": "",    "pmos_net": "",     "nmos_dev": "",    "nmos_net": ""}
+  ]
+}
